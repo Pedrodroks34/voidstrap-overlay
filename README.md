@@ -47,10 +47,10 @@ $ emerge -av =games-action/voidstrap-9999
 
 ### .NET SDK
 
-Voidstrap currently requires a .NET 10 SDK. This overlay also provides the `10.0.400` `dotnet-sdk-bin` ebuild used to build the live version:
+Voidstrap currently requires a .NET 11 SDK. Since Gentoo repository already have a .NET 11 SDK ebuild, this overlay only provides the `10.0.400` `dotnet-sdk-bin` ebuild used to build 1.1.3.7 Voidstrap version:
 
 ```console
 $ emerge -av dev-dotnet/dotnet-sdk-bin
 ```
 
-After adding the overlay, Portage will be able to resolve the required SDK when installing Voidstrap.
+After adding the overlay, Portage will be able to resolve the required SDK when installing Voidstrap 1.1.3.7.
